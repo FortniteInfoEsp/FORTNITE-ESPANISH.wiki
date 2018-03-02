@@ -1,1 +1,1 @@
-Welcome to the FORTNITE-ESPANISH wiki!
+Bienvenido A las noticias en Esp de FORTNITE!
