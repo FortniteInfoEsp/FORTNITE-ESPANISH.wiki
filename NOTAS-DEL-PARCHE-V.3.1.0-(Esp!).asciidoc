@@ -1,0 +1,98 @@
+**Aterrizaje Afortunado (Battle Royale)**
+Probad suerte en el nuevo punto de interés de Battle Royale, situado en el borde sur de la isla.
+
+
+**Fusil de caza (Battle Royale)**
+Sin mira... ¡Sin problema! Efectivo a medio y largo alcance. Alberga una única bala en la recámara.
+
+**Escopeta automática fuego de dragón (Salvar el mundo)**
+Esta escopeta automática pesada desata un cono de fuego y destrucción que inflige daño a todos los cáscaras a su alcance.
+
+**Comienzos valientes (Salvar el mundo)**
+¡Uníos a Val en su aventura para convertirse en defensora!
+
+**GENERAL**
+Ahora se pueden usar conjuntamente mandos y ratones.
+**IU**
+Se han actualizado las animaciones de la IU de notificaciones y ahora la pantalla se cierra al momento al descartarla.
+Se ha añadido un diálogo de confirmación al salir del juego mediante el botón de cierre de Windows en PC.
+**Corrección de errores**
+Se ha mejorado el ping en el panel de estadísticas de depuración de red para que sea más preciso al eliminar los tiempos de imágenes del cálculo.
+Se han eliminado algunos de los tirones más serios que podían ocurrir durante la resolución de texturas.
+Se ha corregido un error que provocaba que el texto de ubicación en el buscador de grupo se solapase con los botones y ahora aparece correctamente.
+Se ha corregido un error que provocaba que el icono para seleccionar un espacio del podio para jugadores en la sala desapareciera al cambiar de pestaña.
+
+**ARMAS Y OBJETOS**
+¡Se ha añadido el fusil de caza!
+Fusil de un solo disparo sin mira efectivo a medio y largo alcance.
+Rareza poco común y rara.
+Se puede encontrar en cofres del tesoro y botín de suelo.
+Se han ajustado las frecuencias de aparición incoherentes de varias rarezas de armas.
+Posibilidad de aparición del fusil de asalto de ráfaga por rareza:
+Se ha reducido la común un 20%.
+Se ha aumentado la poco común un 60%.
+Se ha aumentado la rara un 150%.
+Posibilidad de aparición del revólver por rareza:
+Se ha reducido la común un 10%.
+Se ha aumentado la poco común un 33%.
+Se ha aumentado la rara un 75%.
+Posibilidad de aparición de la escopeta táctica por rareza:
+Se ha reducido la poco común un 10%.
+Se ha aumentado la rara un 33%.
+Se ha aumentado la épica un 75%.
+Estas armas tenían frecuencias de aparición innecesariamente bajas a medida que subían de rareza. Este cambio no afecta a la probabilidad general de encontrar estos tipos de armas, sino que aumenta la posibilidad de encontrar una versión de rareza superior. - Comentario de los desarrolladores
+Corrección de errores
+Se han corregido las discrepancias entre la ubicación de la mira y la del destello del disparo al disparar a objetivos a corta distancia.
+Se han corregido incoherencias en la colisión de la escopeta al apuntar a través de aberturas o esquinas.
+JUGABILIDAD
+Se han aplicado pequeños ajustes al botín de las siguientes ubicaciones:
+Ribera Repipi (se han eliminado 13 ubicaciones en las que aparece botín de suelo y 4 cofres)
+Terreno industrial al noreste de Industrias Inodoras (se han eliminado 4 ubicaciones en las que aparece botín de suelo y 3 cofres)
+Pisos Picados (se han eliminado 8 ubicaciones en las que aparece botín de suelo y 4 cofres)
+Corrección de errores
+Se han corregido errores que provocaban que las armas no se equiparan porque no estaban cargadas.
+Así se resuelve un error que provocaba que las armas no se equiparan y no funcionaran al principio de la partida.
+Se ha trabajado para resolver el error que provocaba que los jugadores no pudieran construir de forma repentina en raras ocasiones.
+Se ha corregido un cuelgue que se producía si los jugadores sacaban la pelota fuera de Parque Placentero o del estadio de fútbol.
+Se han corregido algunos casos extremos en los que los jugadores podían lanzar granadas al otro lado al pegarse a rampas o techos.
+Se ha corregido la bomba de boogie porque no actualizaba correctamente su duración al golpear a un jugador con más de una.
+Se ha corregido un error que reducía la distancia a la que podía verse la luz de los cofres.
+Se ha corregido un error que provocaba que el marcador de fútbol asignara puntos al equipo equivocado en Parque Placentero.
+MUNDO
+Se ha añadido el nuevo punto de interés "Aterrizaje Afortunado" al borde sur de la isla.
+IU
+Ahora recibiréis sugerencias de grupo en la sala.
+Ahora las características avanzadas de presencia informan del tamaño del grupo del jugador.
+Se han añadido nuevas animaciones de inicio y final a la notificación de invitación de grupo.
+Ahora la notificación de invitación se cierra al hacer clic en ella.
+El texto de las características avanzadas de presencia que sea demasiado largo ya no se solapará con los botones de invitar y unirse.
+Corrección de errores
+Se ha corregido un error que impedía el uso de gestos en la sala si un jugador se marchaba.
+Se ha corregido un error que provocaba que no se renderizara el texto correctamente al cambiar el idioma a chino o coreano.
+Se ha corregido un error que provocaba que el modo a 60 FPS regresara a 30 tras volver a iniciar el juego en PS4™.
+Se ha corregido un error que provocaba que el diálogo del buscador de grupo apareciera dos veces.
+Se ha corregido un error que provocaba que los grupos completos aparecieran como jugadores en solitario a los que poder unirse.
+Se ha corregido un error que provocaba que a veces la acción de invitar y unirse no se mostrara correctamente.
+Se ha corregido un error que provocaba que a veces la barra de grupo no mostrara los miembros al estar en un escuadrón completo.
+ARTE/ANIMACIÓN
+Se han vuelto a habilitar los efectos de polvo al esprintar con los ajustes bajos.
+Ahora la posición para disparar sin mira se mantiene si el jugador ha disparado recientemente y cambiado de arma.
+Corrección de errores
+Se ha corregido el temblor del jugador al deslizarse contra una superficie.
+Se ha corregido un error que provocaba que otros personajes no aparecieran animados al observarlos tras ser eliminado.
+Se ha corregido un error que provocaba que las armas se desenfundaran antes al usar gestos.
+Se han corregido las partes del cuerpo de los personajes que no aparecían animadas en frecuencias de imágenes bajas.
+Se han corregido los efectos visuales del escudo que no se mostraban correctamente en los trajes de as alpino y cascanueces.
+Se ha actualizado la bandera en el brazo del as alpino de EE. UU. para que esté orientada en la dirección correcta.
+SONIDO
+Se ha reducido el volumen del sonido de la pistola pesada para que coincida con el del revólver.
+Se ha reducido el volumen de los molinos en Acres Anárquicos y Latifundio Letal.
+Corrección de errores
+Se ha restablecido el volumen del sonido al golpear puntos débiles a como era antes del v.3.0.0.
+Se ha corregido un error que provocaba que el sonido al construir se reprodujera repetidamente al descender en paracaídas si equipasteis el pico en la sala.
+Se ha corregido un error que provocaba que la música de la sala se reiniciara cada vez que el volumen se bajaba a 0 debido a la música de los gestos.
+Se ha corregido un error que podía provocar que se reprodujera el sonido de la tormenta desde una ubicación del mapa no válida.
+El sonido "clic" del modo de construcción ya no se reproduce cuando el jugador ha caído.
+RENDIMIENTO
+Se ha mejorado la frecuencia de imágenes general al usar menos CPU para los personajes lejanos.
+Se han optimizado los tiempos de carga de las armas y se ha reducido su uso de memoria.
