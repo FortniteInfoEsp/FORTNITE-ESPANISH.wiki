@@ -13,9 +13,11 @@ Esta escopeta automática pesada desata un cono de fuego y destrucción que infl
 
 **GENERAL**
 Ahora se pueden usar conjuntamente mandos y ratones.
+
 **IU**
 Se han actualizado las animaciones de la IU de notificaciones y ahora la pantalla se cierra al momento al descartarla.
 Se ha añadido un diálogo de confirmación al salir del juego mediante el botón de cierre de Windows en PC.
+
 **Corrección de errores**
 Se ha mejorado el ping en el panel de estadísticas de depuración de red para que sea más preciso al eliminar los tiempos de imágenes del cálculo.
 Se han eliminado algunos de los tirones más serios que podían ocurrir durante la resolución de texturas.
@@ -44,12 +46,14 @@ Estas armas tenían frecuencias de aparición innecesariamente bajas a medida qu
 Corrección de errores
 Se han corregido las discrepancias entre la ubicación de la mira y la del destello del disparo al disparar a objetivos a corta distancia.
 Se han corregido incoherencias en la colisión de la escopeta al apuntar a través de aberturas o esquinas.
-JUGABILIDAD
+
+**JUGABILIDAD**
 Se han aplicado pequeños ajustes al botín de las siguientes ubicaciones:
 Ribera Repipi (se han eliminado 13 ubicaciones en las que aparece botín de suelo y 4 cofres)
 Terreno industrial al noreste de Industrias Inodoras (se han eliminado 4 ubicaciones en las que aparece botín de suelo y 3 cofres)
 Pisos Picados (se han eliminado 8 ubicaciones en las que aparece botín de suelo y 4 cofres)
-Corrección de errores
+
+**CORRECION DE ERRORES**
 Se han corregido errores que provocaban que las armas no se equiparan porque no estaban cargadas.
 Así se resuelve un error que provocaba que las armas no se equiparan y no funcionaran al principio de la partida.
 Se ha trabajado para resolver el error que provocaba que los jugadores no pudieran construir de forma repentina en raras ocasiones.
@@ -58,9 +62,11 @@ Se han corregido algunos casos extremos en los que los jugadores podían lanzar 
 Se ha corregido la bomba de boogie porque no actualizaba correctamente su duración al golpear a un jugador con más de una.
 Se ha corregido un error que reducía la distancia a la que podía verse la luz de los cofres.
 Se ha corregido un error que provocaba que el marcador de fútbol asignara puntos al equipo equivocado en Parque Placentero.
-MUNDO
+
+**MUNDO**
 Se ha añadido el nuevo punto de interés "Aterrizaje Afortunado" al borde sur de la isla.
-IU
+
+**IU**
 Ahora recibiréis sugerencias de grupo en la sala.
 Ahora las características avanzadas de presencia informan del tamaño del grupo del jugador.
 Se han añadido nuevas animaciones de inicio y final a la notificación de invitación de grupo.
@@ -74,7 +80,8 @@ Se ha corregido un error que provocaba que el diálogo del buscador de grupo apa
 Se ha corregido un error que provocaba que los grupos completos aparecieran como jugadores en solitario a los que poder unirse.
 Se ha corregido un error que provocaba que a veces la acción de invitar y unirse no se mostrara correctamente.
 Se ha corregido un error que provocaba que a veces la barra de grupo no mostrara los miembros al estar en un escuadrón completo.
-ARTE/ANIMACIÓN
+
+**ARTE/ANIMACIÓN**
 Se han vuelto a habilitar los efectos de polvo al esprintar con los ajustes bajos.
 Ahora la posición para disparar sin mira se mantiene si el jugador ha disparado recientemente y cambiado de arma.
 Corrección de errores
@@ -84,7 +91,8 @@ Se ha corregido un error que provocaba que las armas se desenfundaran antes al u
 Se han corregido las partes del cuerpo de los personajes que no aparecían animadas en frecuencias de imágenes bajas.
 Se han corregido los efectos visuales del escudo que no se mostraban correctamente en los trajes de as alpino y cascanueces.
 Se ha actualizado la bandera en el brazo del as alpino de EE. UU. para que esté orientada en la dirección correcta.
-SONIDO
+
+**SONIDO**
 Se ha reducido el volumen del sonido de la pistola pesada para que coincida con el del revólver.
 Se ha reducido el volumen de los molinos en Acres Anárquicos y Latifundio Letal.
 Corrección de errores
@@ -93,6 +101,9 @@ Se ha corregido un error que provocaba que el sonido al construir se reprodujera
 Se ha corregido un error que provocaba que la música de la sala se reiniciara cada vez que el volumen se bajaba a 0 debido a la música de los gestos.
 Se ha corregido un error que podía provocar que se reprodujera el sonido de la tormenta desde una ubicación del mapa no válida.
 El sonido "clic" del modo de construcción ya no se reproduce cuando el jugador ha caído.
-RENDIMIENTO
+
+**RENDIMIENTO**
 Se ha mejorado la frecuencia de imágenes general al usar menos CPU para los personajes lejanos.
 Se han optimizado los tiempos de carga de las armas y se ha reducido su uso de memoria.
+
+**LINK ORIGINAL!** : https://www.epicgames.com/fortnite/es-ES/news/v3-1-0-patch-notes  [EPIC GAMES]
